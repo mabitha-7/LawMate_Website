@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LawMate</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #fffdf3, #fff1c1);
+      font-family: "Noto Sans Tamil", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      width: 90%;
+      max-width: 450px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #d4af37;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    button {
+      width: 48%;
+      background: #d4af37;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #b7950b;
+    }
+    #output {
+      margin-top: 20px;
+      background: #fff9e6;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: left;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>⚖️ LawMate</h1>
+    <input type="text" id="law-input" placeholder="உங்கள் கேள்வியை உள்ளிடவும்...">
+    <input type="text" id="district-input" placeholder="உங்கள் மாவட்டம்...">
+    <div>
+      <button id="getHelp">💬 Get Help</button>
+      <button id="voice">🎤 Voice Input</button>
+    </div>
+    <div id="output"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
